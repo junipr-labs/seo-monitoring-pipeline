@@ -1,0 +1,14 @@
+{
+  "name": "seo-monitoring-pipeline",
+  "version": "1.0.0",
+  "description": "Track keyword rankings and technical SEO health on a weekly schedule",
+  "main": "src/pipeline.js",
+  "scripts": {
+    "start": "node src/pipeline.js"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.0"
+  },
+  "author": "Jesse Eldridge <dev@junipr.io>",
+  "license": "MIT"
+}
